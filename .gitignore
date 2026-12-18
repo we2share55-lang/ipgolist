@@ -1,0 +1,18 @@
+# Claude Code / Python
+.claude/
+__pycache__/
+*.pyc
+
+# 업무 데이터 (정산서, 입출금명세서, 입고리스트, 처리기록 등)
+보관용/
+새 폴더/
+시작전업로드/
+테스트파일 원본/
+*.xls
+*.xlsx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+Thumbs.db
+~$*
